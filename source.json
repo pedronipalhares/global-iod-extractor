@@ -1,0 +1,22 @@
+{
+  "name": "Global · IOD",
+  "hosts": [
+    "sealevel.jpl.nasa.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_iod",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_CLIMATE_IOD_HISTORICAL.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
